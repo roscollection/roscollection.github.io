@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ros. Collections</title><style>body{background:#101c28}</style><script>
+const root='https://pocomaxa3-75.github.io/Pocomaxa-Repository/collections/';
+fetch(root,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.text()}).then(html=>{
+ document.open();document.write(html.replace('<head>','<head><base href="'+root+'">'));document.close();
+}).catch(()=>location.replace(root+location.search+location.hash));
+</script>
